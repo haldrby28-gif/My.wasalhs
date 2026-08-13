@@ -1,4 +1,4 @@
-package com.mywasalha.screens
+package com.waselha.customer.screens
 
 import android.content.Intent
 import android.os.Bundle
@@ -9,9 +9,9 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.firebase.firestore.FirebaseFirestore
-import com.mywasalha.R
-import com.mywasalha.adapters.ProductAdapter
-import com.mywasalha.models.Product
+import com.waselha.customer.R
+import com.waselha.customer.adapters.ProductAdapter
+import com.waselha.customer.models.Product
 
 class MenuActivity : AppCompatActivity() {
 
@@ -44,26 +44,18 @@ class MenuActivity : AppCompatActivity() {
         loadProducts(restaurantId)
 
         cartButton.setOnClickListener {
-            startActivity(
-                Intent(
-                    this,
-                    CartActivity::class.java
-                )
-            )
+            startActivity(Intent(this, CartActivity::class.java))
         }
     }
 
     private fun loadProducts(restaurantId: String) {
-
         db.collection("products")
             .whereEqualTo("restaurantId", restaurantId)
             .get()
             .addOnSuccessListener { documents ->
-
                 products.clear()
 
                 for (document in documents) {
-
                     val product = Product(
                         id = document.id,
                         name = document.getString("name") ?: "",
@@ -71,15 +63,17 @@ class MenuActivity : AppCompatActivity() {
                         price = document.getDouble("price") ?: 0.0,
                         restaurantId = document.getString("restaurantId") ?: ""
                     )
-
                     products.add(product)
                 }
 
                 adapter.notifyDataSetChanged()
             }
             .addOnFailureListener {
-
                 Toast.makeText(
                     this,
                     "فشل تحميل المنتجات",
-                   
+                    Toast.LENGTH_SHORT
+                ).show()
+            }
+    }
+}

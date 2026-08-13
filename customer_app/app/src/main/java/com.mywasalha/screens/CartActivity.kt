@@ -1,4 +1,4 @@
-package com.mywasalha.screens
+package com.waselha.customer.screens
 
 import android.content.Intent
 import android.os.Bundle
@@ -8,9 +8,9 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.mywasalha.R
-import com.mywasalha.adapters.CartAdapter
-import com.mywasalha.firebase.CartManager
+import com.waselha.customer.R
+import com.waselha.customer.adapters.CartAdapter
+import com.waselha.customer.firebase.CartManager
 
 class CartActivity : AppCompatActivity() {
 

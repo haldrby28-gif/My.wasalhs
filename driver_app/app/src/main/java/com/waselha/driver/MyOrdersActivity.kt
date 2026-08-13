@@ -1,4 +1,4 @@
-package com.mywasalha.driver
+package com.waselha.driver
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

@@ -1,4 +1,4 @@
-package com.mywasalha.driver
+package com.waselha.driver
 
 import android.view.LayoutInflater
 import android.view.View
@@ -84,7 +84,7 @@ class AvailableOrderAdapter(
 
 
         holder.address.text =
-            "العنوان: ${order.address}"
+            "العنوان: ${order.deliveryAddress}"
 
 
         holder.price.text =

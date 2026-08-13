@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_orders.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_orders.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_admin_dashboard.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_add_restaurant.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_add_restaurant.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_item_order.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/mipmap_ic_launcher.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_login.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_drivers.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_drivers.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_order_details.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_order_details.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_item_driver.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/item_driver.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_restaurants.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_restaurants.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/mipmap_ic_launcher_round.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/mipmap/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_activity_add_driver.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/activity_add_driver.xml"
+    },
+    {
+        "merged": "com.waselha.admin.admin_app-debug-41:/layout_item_restaurant.xml.flat",
+        "source": "com.waselha.admin.admin_app-main-35:/layout/item_restaurant.xml"
+    }
+]

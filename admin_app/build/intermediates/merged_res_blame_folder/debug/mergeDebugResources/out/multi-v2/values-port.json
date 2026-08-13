@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.waselha.admin.admin_app-mergeDebugResources-39:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/home/codespace/.gradle/caches/transforms-4/d64541282a5ade774baffc56437ad118/transformed/appcompat-1.7.0/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

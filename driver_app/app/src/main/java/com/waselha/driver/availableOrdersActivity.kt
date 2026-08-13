@@ -1,4 +1,4 @@
-package com.mywasalha.driver
+package com.waselha.driver
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
@@ -24,7 +24,7 @@ class AvailableOrdersActivity : AppCompatActivity() {
 
 
         recyclerView =
-            findViewById(R.id.ordersRecyclerView)
+            findViewById(R.id.recyclerOrders)
 
 
         recyclerView.layoutManager =

@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/layout_activity_login.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/mipmap_ic_launcher_round.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/mipmap/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/layout_activity_driver_dashboard.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/layout/activity_driver_dashboard.xml"
+    },
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/mipmap_ic_launcher.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/layout_activity_available_orders.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/layout/activity_available_orders.xml"
+    },
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/layout_item_available_order.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/layout/item_available_order.xml"
+    },
+    {
+        "merged": "com.waselha.driver.driver_app-debug-41:/layout_activity_my_orders.xml.flat",
+        "source": "com.waselha.driver.driver_app-main-35:/layout/activity_my_orders.xml"
+    }
+]

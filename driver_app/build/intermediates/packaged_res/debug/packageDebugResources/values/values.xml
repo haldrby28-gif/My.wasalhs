@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">211540847218-1t7u0pvq6ktphkn42gh32e58j90s1cpg.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">211540847218</string>
+    <string name="google_api_key" translatable="false">AIzaSyAR5QEhI6jIjqF9fP9tY7zfuasstHI8_UI</string>
+    <string name="google_app_id" translatable="false">1:211540847218:android:66032b156c169134db30eb</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAR5QEhI6jIjqF9fP9tY7zfuasstHI8_UI</string>
+    <string name="google_storage_bucket" translatable="false">wassalha-afe6b.firebasestorage.app</string>
+    <string name="project_id" translatable="false">wassalha-afe6b</string>
+</resources>

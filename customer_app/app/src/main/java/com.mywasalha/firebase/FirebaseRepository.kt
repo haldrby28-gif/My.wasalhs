@@ -1,4 +1,4 @@
-package com.mywasalha.firebase
+package com.waselha.customer.firebase
 
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Query

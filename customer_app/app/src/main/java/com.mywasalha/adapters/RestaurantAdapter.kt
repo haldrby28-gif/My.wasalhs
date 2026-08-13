@@ -15,8 +15,8 @@ class RestaurantAdapter(
 ) : RecyclerView.Adapter<RestaurantAdapter.RestaurantViewHolder>() {
 
     class RestaurantViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
-        val name: TextView = itemView.findViewById(R.id.restaurantName)
-        val address: TextView = itemView.findViewById(R.id.restaurantAddress)
+        val name: TextView = itemView.findViewById(R.id.txtRestaurantName)
+        val address: TextView = itemView.findViewById(R.id.txtRestaurantAddress)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RestaurantViewHolder {

@@ -1,4 +1,4 @@
-package com.mywasalha.driver
+package com.waselha.driver
 
 import android.content.Intent
 import android.os.Bundle
